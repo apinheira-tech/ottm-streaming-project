@@ -14,9 +14,11 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
-*.iws
+.idea/
 *.iml
+*.iws
+out/
+*.log
 *.ipr
 
 ### NetBeans ###
@@ -31,3 +33,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+######### GIT #########
+# .gitattributes
+.gitattributes
